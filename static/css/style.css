@@ -1,0 +1,5 @@
+
+body { font-family: 'Segoe UI', sans-serif; background-color: #eaeaea; margin: 0; padding: 0; }
+.container { max-width: 800px; margin: 40px auto; padding: 20px; background: #fff; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #2c3e50; }
+.panel { padding: 20px; background: #f9f9f9; border-radius: 8px; }

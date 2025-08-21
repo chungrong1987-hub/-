@@ -1,0 +1,10 @@
+
+services:
+  - type: web
+    name: xianxia-rpg
+    env: python
+    buildCommand: ""
+    startCommand: "python app.py"
+    repo: https://github.com/chungrong1987/xianxia_game
+    branch: master
+    autoDeploy: true
